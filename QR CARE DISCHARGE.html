@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QR Care Discharge - Ruang Cempaka RSUD Prof. Dr. w. Z. Johannes Kupang</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f7fb;
+  color: #333;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* HEADER */
+.header {
+  background: #0b5ed7;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+
+.brand {
+  font-weight: bold;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.nav {
+  display: flex;
+  gap: 15px;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+}
+
+.nav a:hover {
+  background: rgba(255,255,255,0.15);
+}
+
+.menu-toggle {
+  display: none;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, #0b5ed7, #00b4d8);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+.badge {
+  display: inline-block;
+  background: rgba(255,255,255,0.15);
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+/* SECTION */
+section {
+  padding: 60px 20px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #0b5ed7;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+/* PERAWATAN DI RUMAH */
+.homecare {
+  background: #ffffff;
+}
+
+.homecare p {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+  line-height: 1.7;
+}
+
+/* FOOTER */
+.footer {
+  background: #0b5ed7;
+  color: white;
+  padding: 40px 20px;
+  margin-top: 40px;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .nav {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background: #0b5ed7;
+    flex-direction: column;
+  }
+
+  .nav.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+    color: white;
+    font-size: 20px;
+  }
+
+  .nav a {
+    padding: 15px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container header-inner">
+
+    <div class="brand">
+      <i class="fa-solid fa-hospital"></i>
+      Ruang Cempaka | RSUD Prof. Dr. W. Z. Johannes Kupang
+    </div>
+
+    <nav class="nav" id="navMenu">
+  <a href="#"><i class="fa-solid fa-house"></i> Home</a>
+  <a href="#homecare"><i class="fa-solid fa-house-medical"></i> Perawatan di Rumah</a>
+  <a href="#nutrisi"><i class="fa-solid fa-apple-whole"></i> Nutrisi</a>
+  <a href="#evaluasi"><i class="fa-solid fa-clipboard-check"></i> Evaluasi</a>  
+</nav>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="badge">
+    <i class="fa-solid fa-qrcode"></i> QR CARE DISCHARGE
+  </div>
+
+  <h1>Perawatan Pasien Lebih Aman & Digital</h1>
+
+  <p>
+    Sistem QR Code Ruang Cempaka RSUD Prof. Dr. W. Z. Johannes Kupang untuk membantu pasien
+    mengakses informasi perawatan setelah pulang dari rumah sakit secara cepat dan aman.
+  </p>
+</section>
+
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perawatan di Rumah - RSUD Kupang</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f7fb;
+  color: #333;
+}
+
+/* HEADER */
+.header {
+  background: #0b5ed7;
+  color: white;
+  padding: 20px;
+}
+
+.header a {
+  color: white;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, #0b5ed7, #00b4d8);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-size: 34px;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+  color: #0b5ed7;
+  margin-bottom: 10px;
+}
+
+.icon {
+  font-size: 22px;
+  color: #0b5ed7;
+  margin-bottom: 10px;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #0b5ed7;
+  color: white;
+  margin-top: 40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HOME -->
+<section id="#" class="#">
+
+  <h2>QR Care Discharge</h2>
+
+  <p style="max-width:900px;margin:auto;text-align:center;line-height:1.7;">
+    QR Care Discharge adalah sistem digital dari Ruang Cempaka RSUD Prof. Dr. W. Z. Johannes Kupang
+    yang memberikan akses cepat kepada pasien dan keluarga untuk mendapatkan
+    informasi perawatan setelah pulang dari rumah sakit.
+    <br><br>
+    Melalui QR Code, pasien dapat mengakses:
+    <b>Edukasi Nutrisi, Edukasi Kesehatan, dan Panduan Perawatan di Rumah</b>
+    tanpa harus kembali ke rumah sakit.
+  </p>
+
+  
+ <!-- PERAWATAN DI RUMAH -->
+<section id="homecare" class="homecare">
+
+  <h2>Perawatan di Rumah</h2>
+
+  <p>
+    Setelah pasien dipulangkan dari rumah sakit, perawatan berlanjut di rumah.
+    Melalui QR Care Discharge, keluarga mendapatkan panduan lengkap untuk menjaga kondisi pasien tetap stabil dan aman.
+  </p>
+
+  <br>
+
+  <div class="grid">
+    <div class="card">
+      <div class="icon"><i class="fa-solid fa-hands-wash"></i></div>
+      <h3>Cuci Tangan yang Benar</h3>
+      <p>Cuci tangan dengan sabun minimal 40-60 detik sebelum dan sesudah melakukan tindakan</p>
+        <a href="https://youtu.be/ThHvf9N-6I8" target="_blank">
+        ▶ Lihat Video Edukasi
+        </a>
+        <br>
+        <a href="https://drive.google.com/drive/folders/1BNnjXOR2KfjFEe5Dubd3xmx_THT6qcmu" download>
+        📎 Download Leaflet
+        </a>
+        <br>
+         <a href="https://drive.google.com/drive/u/0/folders/1IubXwHWqs7m3C9qSpZ6tPYmYJ7RQPsOr" download>
+        📎 Download Poster
+        </a>
+    </div>
+
+    <div class="card">
+      <div class="icon"><i class="fa-solid fa-head-side-cough"></i></div>
+      <h3>Etika Batuk & Bersin</h3>
+      <p>Tutup mulut dengan siku atau tisu untuk mencegah penyebaran penyakit.</p>
+        <a href="https://youtu.be/NAOWhQcx6sc" target="_blank">
+          ▶ Lihat Video Edukasi
+        </a>
+        <br>
+        <a href="https://drive.google.com/drive/folders/1oj4i6hnOpnBpReV0BMWJyPD4g9210y4S" download>
+          📎 Download Leaflet
+        </a>
+        <br>
+         <a href="https://drive.google.com/drive/u/0/folders/1IV8JhcTyP0lPd4xXl7acYcB6JQK3uQzc" download>
+        📎 Download Poster
+        </a>
+    </div>
+
+    <div class="card">
+      <div class="icon"><i class="fa-solid fa-syringe"></i></div>
+      <h3>Penyuntikan Insulin Aman</h3>
+      <p>Gunakan alat steril dan ikuti jadwal dosis sesuai anjuran tenaga kesehatan.</p>
+        <a href="https://youtu.be/baV4rqr82To" target="_blank">
+          ▶ Lihat Video Edukasi
+        </a>
+        <br>
+        <a href="https://drive.google.com/drive/folders/1CUTLCsf3su6CtArB_fY4xO0OVd70Jokw" download>
+          📎 Download Leaflet
+        </a>
+        <br>
+         <a href="https://drive.google.com/drive/u/0/folders/1L2ov4vcs6CKmU1So7nzLPU9jD3iB3tPg" download>
+        📎 Download Poster
+        </a>
+    </div>
+
+    <div class="card">
+      <div class="icon"><i class="fa-solid fa-bowl-food"></i></div>
+      <h3>Pemberian Makan via NGT</h3>
+      <p>Pastikan posisi pasien benar dan makanan diberikan sesuai prosedur medis.</p>
+        <a href="https://youtu.be/A46VhJwH7Po" target="_blank">
+          ▶ Lihat Video Edukasi
+        </a>
+        <br>
+        <a href="https://drive.google.com/drive/folders/1Y2LBHuLi7ON-ecabT3Pm_tCZ8x_Sbu8c" download>
+          📎 Download Leaflet
+        </a>
+        <br>
+         <a href="https://drive.google.com/drive/u/0/folders/1sTrMgy1d9Xr6Ohoiro_EVpvLZf8Lmm30" download>
+        📎 Download Poster
+        </a>
+    </div>
+
+    <div class="card">
+      <div class="icon"><i class="fa-solid fa-bed-pulse"></i></div>
+      <h3>Mobilisasi Pasien Tirah Baring</h3>
+      <p>Lakukan perubahan posisi setiap 2 jam untuk mencegah luka tekan.</p>
+        <a href="https://youtu.be/JVAsRk5SjFc" target="_blank">
+          ▶ Lihat Video Edukasi
+        </a>
+        <br>
+        <a href="https://drive.google.com/drive/folders/1FEY-XegH4kENbcPFz7GNB9IgLGJ9_rSG" download>
+          📎 Download Leaflet
+        </a>
+        <br>
+         <a href="https://drive.google.com/drive/u/0/folders/1vyoHHRCwPqrvK3m--idWo8Mz9-XWlX9o" download>
+        📎 Download Poster
+        </a>
+    </div>
+
+    <div class="card">
+      <div class="icon"><i class="fa-solid fa-bandage"></i></div>
+      <h3>Perawatan Luka</h3>
+      <p>Bersihkan luka secara steril dan ganti balutan sesuai instruksi medis.</p>
+        <a href="https://youtu.be/sOaA1w7BfBw" target="_blank">
+          ▶ Lihat Video Edukasi
+        </a>
+        <br>
+        <a href="https://drive.google.com/drive/folders/15M2bhHnmVrPBByNKbvANBb3cI4jB7xMV" download>
+          📎 Download Leaflet
+        </a>
+        <br>
+         <a href="https://drive.google.com/drive/u/0/folders/1tI5SWySgANtnCDx62qjuWwtgaZLJfJEA" download>
+        📎 Download Poster
+        </a>
+    </div>
+
+  </div>
+
+<!-- Nutrisi -->
+<section id="nutrisi" class="nutrisi">
+  
+  <h2>Pedoman Nutrisi Pasien</h2>
+  <!-- isi card nutrisi di sini -->
+  <p style="max-width:900px; margin:auto; text-align:center; line-height:1.8; margin-top:15px;">
+  Melalui layanan <strong>QR Care Discharge</strong>, RSUD Prof. Dr. W. Z. Johannes Kupang menyediakan
+  informasi dan edukasi nutrisi yang dapat diakses dengan mudah oleh pasien dan keluarga melalui
+  smartphone. Panduan ini disusun untuk membantu memilih makanan yang sesuai dengan kondisi pasien,
+  menjaga asupan cairan, serta mendukung perawatan lanjutan di rumah dengan aman dan terarah.
+</p>
+    <p style="max-width:900px;margin:auto;text-align:center;line-height:1.7;">
+      <a href="https://drive.google.com/drive/folders/16Vay9X5-strCR5SUObQ37Uwl2L1NRtvC?usp=drive_link" download>
+          📎 Download Leaflet
+    </a>
+</section>
+
+ <!-- EVALUASI -->
+<section id="evaluasi">
+
+  <h2>Evaluasi Pelayanan & Edukasi Pasien</h2>
+
+  <p style="max-width:900px; margin:auto; text-align:center; line-height:1.8;">
+    Terima kasih telah menggunakan layanan
+    <strong>QR Care Discharge</strong> RSUD Prof. Dr. W. Z. Johannes Kupang.
+    <br><br>
+    Masukan dan penilaian dari pasien maupun keluarga sangat membantu kami
+    dalam meningkatkan mutu pelayanan, edukasi kesehatan, dan pendampingan
+    setelah pasien pulang dari rumah sakit.
+    <br><br>
+    Silakan klik tombol di bawah untuk mengisi formulir evaluasi secara online.
+  </p>
+
+  <div style="text-align:center; margin-top:30px;">
+
+    <a href="https://forms.gle/ISI-LINK-GOOGLE-FORM-DI-SINI"
+       target="_blank"
+       rel="noopener noreferrer"
+       style="
+         display:inline-block;
+         background:#0b5ed7;
+         color:white;
+         padding:14px 28px;
+         border-radius:10px;
+         text-decoration:none;
+         font-size:16px;
+         font-weight:bold;
+       ">
+
+      <i class="fa-solid fa-clipboard-check"></i>
+      Isi Formulir Evaluasi
+      <a href="https://forms.gle/KV7RbKBe6sTRf7ZY8" target="_blank">
+    </a>
+
+  </div>
+
+</section>
+  
+  </div>
+
+
+</section>
+
+<!-- FOOTER -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"><!-- FOOTER START -->
+<footer class="footer">
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <!-- RS Info -->
+      <div class="footer-col">
+        <h3><i class="fa-solid fa-hospital"></i> RSUD W. Z. Johannes Kupang</h3>
+        <p>
+          <i class="fa-solid fa-location-dot"></i>
+          Jl. Moch. Hatta No. 19, Oetete, Oebobo,<br>
+          Kota Kupang, NTT 85111
+        </p>
+      </div>
+
+      <!-- Kontak -->
+      <div class="footer-col">
+        <h4>Kontak</h4>
+        <p><i class="fa-solid fa-phone"></i> (0380) 833614</p>
+        <p><i class="fa-solid fa-truck-medical"></i> IGD: (0380) 820331</p>
+        <p><i class="fa-solid fa-envelope"></i> rsudjohannes@gmail.com</p>
+        <p><i class="fa-solid fa-globe"></i> rsudwzjohanes.nttprov.go.id</p>
+        
+      </div>
+
+      <!-- Jam Layanan -->
+      <div class="footer-col">
+        <h4>Jam Layanan</h4>
+        <p><i class="fa-solid fa-clock"></i> IGD: 24 Jam</p>
+        <p><i class="fa-solid fa-calendar-days"></i> Rawat Jalan: Senin - Jumat</p>
+        <p><i class="fa-solid fa-bed"></i> Rawat Inap: 24 Jam</p>
+      </div>
+
+      <!-- Menu -->
+      <div class="footer-col">
+        <h4>Menu</h4>
+        <a href="#"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="#"><i class="fa-solid fa-stethoscope"></i> Layanan</a>
+        <a href="#"><i class="fa-solid fa-qrcode"></i> QR Care Discharge</a>
+        <a href="#"><i class="fa-solid fa-address-book"></i> Kontak</a>
+      </div>
+
+    </div>
+
+    <!-- Sosial Media -->
+
+   <div class="social">
+     <!-- Facebook -->
+  <a href="https://www.facebook.com/p/RSUD-Prof-Dr-W-Z-Johannes-Kupang-100083616000540/?locale=id_ID" target="_blank" rel="noopener noreferrer">
+    <i class="fa-brands fa-facebook-f"></i>
+  </a>
+
+  <!-- Instagram -->
+  <a href="https://www.instagram.com/rsudjohannes/reels/" target="_blank" rel="noopener noreferrer">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+
+  <!-- TikTok -->
+  <a href="https://www.tiktok.com/content/rsud-prof-w-z-johannes-kupang" target="_blank" rel="noopener noreferrer">
+    <i class="fa-brands fa-tiktok"></i>
+  </a>
+
+  <!-- YouTube -->
+  <a href="https://www.youtube.com/@rsudprofdr.w.z.johannes7629" target="_blank" rel="noopener noreferrer">
+    <i class="fa-brands fa-youtube"></i>
+  </a>
+
+</div>
+
+    <div class="footer-bottom">
+      <p>© 2026 RSUD Prof. Dr. W. Z. Johannes Kupang. All Rights Reserved.</p>
+    </div>
+
+  </div>
+</footer>
+
+<style>
+.footer {
+  background: #0b5ed7;
+  color: white;
+  padding: 50px 20px 20px;
+  margin-top: 60px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.footer h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.footer h4 {
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #dbe9ff;
+}
+
+.footer p, .footer a {
+  font-size: 14px;
+  color: #e9f2ff;
+  text-decoration: none;
+  line-height: 1.8;
+  display: block;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+/* SOCIAL ICONS */
+.social {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.social a {
+  display: inline-block;
+  margin: 0 8px;
+  color: white;
+  font-size: 18px;
+  background: rgba(255,255,255,0.15);
+  padding: 10px;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.social a:hover {
+  background: white;
+  color: #0b5ed7;
+}
+
+/* BOTTOM */
+.footer-bottom {
+  text-align: center;
+  margin-top: 25px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255,255,255,0.3);
+  font-size: 13px;
+  color: #dbe9ff;
+}
+</style>
+<!-- FOOTER END -->
+
+<script>
+function toggleMenu() {
+  document.getElementById("navMenu").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
